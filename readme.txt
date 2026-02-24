@@ -1,5 +1,5 @@
 === Exterwoo - Marketplace Checkout Buttons ===
-Contributors: antigravity
+Contributors: bungrahman
 Donate link: #
 Tags: woocommerce, checkout, marketplace, shopee, tokopedia, tiktok shop
 Requires at least: 5.6

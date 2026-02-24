@@ -4,7 +4,7 @@
  * Plugin URI:  #
  * Description: Adds marketplace checkout buttons to WooCommerce products with advanced license management.
  * Version:     1.1.0
- * Author:      Antigravity
+ * Author:      bungrahman
  * Text Domain: exterwoo
  * WC tested up to: 8.5.0
  */
